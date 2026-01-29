@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+yt-dlp
+httpx
+psutil
+selectolax
+pydantic
+python-multipart
