@@ -24,13 +24,7 @@ import shutil
 import tempfile
 import uuid
 
-SPOTIFY_CLIENT_ID = "isitokenkalian ambil di Spotify developer"
-SPOTIFY_CLIENT_SECRET = "isitokenkalian ambil di Spotify developer"
-SPOTIFY_TOKEN_URL = "https://accounts.spotify.com/api/token"
-SPOTIFY_API_URL = "https://api.spotify.com/v1"
-
 OUTPUT_DIR = "storage"
-SPOTIFY_OUTPUT_DIR = "spotify_storage"
 COOKIES_FILE = "yt.txt"
 BANNED_IP_FILE = "bannedip.json"
 MAX_REQUESTS_PER_MINUTE = 35
